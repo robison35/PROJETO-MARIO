@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mario Bros</title>
+</head>
+<body>
+    <div class="cabecalho">
+        <img src="./img/logo-header.png" alt="logo-cabecalho-mario">
+        <a href="#">Home</a>
+        <a href="./conosco.html" target="_blank">Fale conosco</a>
+        <a href="./servicos.html" target="_blank">Nossos serviços</a>
+    </div>
+    <div class="caixa-principal">
+        <div class="caixa-texto">
+        <img src="./img/logo.png" alt="logo-site-mario" class="logo-mario">
+
+        <p>
+            🔧 Encanadores Mario & Luigi - Resolvendo Seus Problemas Hidráulicos Com Estilo! 🔧
+        </p>
+        <p>
+            Você já se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos 
+            entupidos ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia! 
+            Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!
+        </p>
+
+        <button onclick="cliqueNoBotao()">Entre em contato</button>
+    </div>
+    <div class="marios">
+        <img src="./img/mario.png" alt="logo-do-mario-luidi" class="logo-luidi-mario">
+    </div>
+    </div>
+    <div class="caixa-video">
+        <video src="./img/video.mp4" autoplay loop muted></video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <div class="caixa-link-whatsapp">
+        <a href="https://wa.me/5548999213456?text=Ol%C3%A1%20preciso%20de%20um%20servi%C3%A7o%20top%20das%20gal%C3%A1xiasssss." target="_blank" class="link-whatsapp">
+            <img src="./img/whatsapp.png" alt="whatsapp-mario">
+        </a>
+    </div>
+
+    <form class="formulario"action="https://formcarry.com/s/WW6AcJ7sKPk"method="POST"enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nome">
+        <input placeholder="Seu email" type="email" name="email">
+        <textarea placeholder="Digite o que precisa" name="o que precisa"></textarea>
+        <button type="submit">Pedir orçamento</button>
+    </form>
+    <div class="mascara-formulario" onclick="esconderForm()">
+
+    </div>
+    <script src="./scripts.js"></script>
+</body>
+</html>
